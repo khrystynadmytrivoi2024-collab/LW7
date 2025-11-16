@@ -1,0 +1,3 @@
+PassengerWagon;KUPE;50;500.00;MEDIUM
+PassengerWagon;BUSINESS;16;350.00;HIGH
+PassengerWagon;LUX;10;300.00;LUXURY
